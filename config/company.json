@@ -1,0 +1,51 @@
+{
+  "company": {
+    "name_ar": "ورشة النور للأثاث",
+    "timezone": "Africa/Cairo",
+    "whatsapp_number": "+201000000000",
+    "manager_phone": "+201000000001"
+  },
+  "policy": {
+    "grace_minutes": 10,
+    "overtime_rounding_minutes": 15,
+    "overtime_min_daily_minutes": 30,
+    "count_early_leave": true,
+    "round_late_to_minutes": 1
+  },
+  "shifts": [
+    {
+      "id": "morning",
+      "name_ar": "الوردية الصباحية",
+      "start": "09:00",
+      "end": "17:00",
+      "break_minutes": 30,
+      "grace_minutes": 10,
+      "days": ["sun", "mon", "tue", "wed", "thu"]
+    },
+    {
+      "id": "evening",
+      "name_ar": "الوردية المسائية",
+      "start": "14:00",
+      "end": "22:00",
+      "break_minutes": 30,
+      "grace_minutes": 15,
+      "days": ["sat", "sun", "mon", "tue", "wed", "thu"]
+    },
+    {
+      "id": "night",
+      "name_ar": "وردية الأمن الليلية",
+      "start": "22:00",
+      "end": "06:00",
+      "break_minutes": 0,
+      "grace_minutes": 10,
+      "days": ["sat", "sun", "mon", "tue", "wed", "thu"],
+      "overnight": true
+    }
+  ],
+  "employees": [
+    {"id": "emp-1", "name": "محمد سيد", "phone": "+201012345678", "role": "نجار", "shift_id": "morning", "active": true},
+    {"id": "emp-2", "name": "سارة أحمد", "phone": "+201098765432", "role": "كاشير", "shift_id": "morning", "active": true},
+    {"id": "emp-3", "name": "أحمد فتحي", "phone": "+201055512345", "role": "مسؤول مخزن", "shift_id": "evening", "active": true},
+    {"id": "emp-4", "name": "حسن علي", "phone": "+201011122233", "role": "أمن", "shift_id": "night", "active": true}
+  ]
+}
